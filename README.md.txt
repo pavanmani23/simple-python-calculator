@@ -49,4 +49,5 @@ Result: 15
 
 ##  Author
 - Pavan Manikanta  
-- GitHub: https://github.com/your-username
+- GitHub: https://github.com/your-username#  Author
+pavan manikanta
